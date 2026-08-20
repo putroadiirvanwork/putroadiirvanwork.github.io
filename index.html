@@ -1,229 +1,540 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Massively by HTML5 UP</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio &amp; CV of Irvan Adi Putro — Information Systems Graduate from Universitas Surabaya (UBAYA) with Web Development internship experience." />
+  <meta name="author" content="Irvan Adi Putro" />
+  <title>Irvan Adi Putro — Portfolio &amp; CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f6e5f'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='16' fill='%23ffffff'%3EI%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-		<!-- Wrapper -->
-			<div id="wrapper" class="fade-in">
+  <!-- Symmetrical Header Navigation -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="logo" href="#" aria-label="Irvan Adi Putro Homepage">
+        <span class="logo-text">Irvan Adi Putro</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle Navigation Menu">
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-				<!-- Intro -->
-					<div id="intro">
-						<h1>This is<br />
-						Massively</h1>
-						<p>A free, fully responsive HTML5 + CSS3 site template designed by <a href="https://twitter.com/ajlkn">@ajlkn</a> for <a href="https://html5up.net">HTML5 UP</a><br />
-						and released for free under the <a href="https://html5up.net/license">Creative Commons license</a>.</p>
-						<ul class="actions">
-							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
-						</ul>
-					</div>
+  <main id="main">
+    <!-- Hero Section (Centered & Symmetrical Layout with Zoomed Face Avatar) -->
+    <section class="hero" aria-labelledby="hero-name">
+      <div class="hero-atmosphere" aria-hidden="true">
+        <div class="hero-orb hero-orb--a"></div>
+        <div class="hero-orb hero-orb--b"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-backdrop"></div>
+      </div>
+      
+      <div class="hero-content">
+        <div class="hero-avatar-wrapper reveal">
+          <div class="hero-avatar-inner">
+            <img
+              class="hero-avatar"
+              src="images/IrvanAdiPutro.jpg"
+              alt="Portrait of Irvan Adi Putro"
+              width="240"
+              height="240"
+            />
+          </div>
+          <div class="avatar-ring-glow"></div>
+        </div>
 
-				<!-- Header -->
-					<header id="header">
-						<a href="index.html" class="logo">Massively</a>
-					</header>
+        <div class="hero-identity reveal">
+          <p class="hero-role">Information Systems Graduate</p>
+          <h1 id="hero-name">Irvan Adi Putro</h1>
+          <p class="hero-lead">
+            Information Systems graduate from <strong>Universitas Surabaya (UBAYA)</strong> with a <strong>3.507 GPA</strong>. Experienced Web Developer Intern at <strong>PT. Bia Bumi Jayendra</strong>, passionate about crafting scalable, user-centric web applications and eager to push creative boundaries.
+          </p>
+          
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+              View Portfolio
+            </a>
+            <a class="btn btn-ghost" href="files/IrvanAdiPutro_CV.pdf" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Download CV (PDF)
+            </a>
+          </div>
+        </div>
 
-				<!-- Nav -->
-					<nav id="nav">
-						<ul class="links">
-							<li class="active"><a href="index.html">This is Massively</a></li>
-							<li><a href="generic.html">Generic Page</a></li>
-							<li><a href="elements.html">Elements Reference</a></li>
-						</ul>
-						<ul class="icons">
-							<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-							<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-							<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-							<li><a href="#" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-						</ul>
-					</nav>
+        <!-- Symmetrical Quick Stats Grid -->
+        <div class="hero-stats reveal">
+          <div class="stat-card">
+            <div class="stat-value">3.507</div>
+            <div class="stat-label">GPA (UBAYA) · Honors</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">Web Dev</div>
+            <div class="stat-label">Intern at PT. Bia Bumi Jayendra</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">Full-Stack</div>
+            <div class="stat-label">Web &amp; Hybrid Mobile</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">2 Langs</div>
+            <div class="stat-label">English &amp; Indonesian</div>
+          </div>
+        </div>
+      </div>
 
-				<!-- Main -->
-					<div id="main">
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About Section">
+        <span>Scroll Down</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </a>
+    </section>
 
-						<!-- Featured Post -->
-							<article class="post featured">
-								<header class="major">
-									<span class="date">April 25, 2017</span>
-									<h2><a href="#">And this is a<br />
-									massive headline</a></h2>
-									<p>Aenean ornare velit lacus varius enim ullamcorper proin aliquam<br />
-									facilisis ante sed etiam magna interdum congue. Lorem ipsum dolor<br />
-									amet nullam sed etiam veroeros.</p>
-								</header>
-								<a href="#" class="image main"><img src="images/pic01.jpg" alt="" /></a>
-								<ul class="actions special">
-									<li><a href="#" class="button large">Full Story</a></li>
-								</ul>
-							</article>
+    <!-- About Section (Symmetrical Cards) -->
+    <section class="section about" id="about">
+      <div class="section-inner">
+        <header class="section-head section-head--centered reveal">
+          <p class="eyebrow">About Me</p>
+          <h2>Bridging Technical Rigor with Creative Problem Solving</h2>
+          <p class="section-lead">A dedicated fresh graduate eager to bring multidisciplinary curiosity, technical excellence, and strong work ethic to innovative engineering challenges.</p>
+        </header>
 
-						<!-- Posts -->
-							<section class="posts">
-								<article>
-									<header>
-										<span class="date">April 24, 2017</span>
-										<h2><a href="#">Sed magna<br />
-										ipsum faucibus</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic02.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">April 22, 2017</span>
-										<h2><a href="#">Primis eget<br />
-										imperdiet lorem</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic03.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">April 18, 2017</span>
-										<h2><a href="#">Ante mattis<br />
-										interdum dolor</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic04.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">April 14, 2017</span>
-										<h2><a href="#">Tempus sed<br />
-										nulla imperdiet</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">April 11, 2017</span>
-										<h2><a href="#">Odio magna<br />
-										sed consectetur</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic06.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">April 7, 2017</span>
-										<h2><a href="#">Augue lorem<br />
-										primis vestibulum</a></h2>
-									</header>
-									<a href="#" class="image fit"><img src="images/pic07.jpg" alt="" /></a>
-									<p>Donec eget ex magna. Interdum et malesuada fames ac ante ipsum primis in faucibus. Pellentesque venenatis dolor imperdiet dolor mattis sagittis magna etiam.</p>
-									<ul class="actions special">
-										<li><a href="#" class="button">Full Story</a></li>
-									</ul>
-								</article>
-							</section>
+        <div class="about-cards-grid">
+          <!-- Card 1: Professional Bio -->
+          <article class="info-card reveal">
+            <div class="card-icon-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </div>
+            <h3>Professional Summary</h3>
+            <p>
+              I graduated with a Bachelor of Computing in Information Systems from <strong>Universitas Surabaya (UBAYA)</strong> with a cumulative GPA of <strong>3.507 / 4.00</strong>.
+            </p>
+            <p>
+              During my internship as a <strong>Web Developer at PT. Bia Bumi Jayendra</strong> in Jakarta, I actively diagnosed bugs, built customizable features, maintained mission-critical databases, and collaborated with cross-functional teams to deliver seamless digital experiences.
+            </p>
+            <div class="location-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <span>Mojokerto, East Java, Indonesia</span>
+            </div>
+          </article>
 
-						<!-- Footer -->
-							<footer>
-								<div class="pagination">
-									<!--<a href="#" class="previous">Prev</a>-->
-									<a href="#" class="page active">1</a>
-									<a href="#" class="page">2</a>
-									<a href="#" class="page">3</a>
-									<span class="extra">&hellip;</span>
-									<a href="#" class="page">8</a>
-									<a href="#" class="page">9</a>
-									<a href="#" class="page">10</a>
-									<a href="#" class="next">Next</a>
-								</div>
-							</footer>
+          <!-- Card 2: Professional Values & Focus -->
+          <article class="info-card reveal">
+            <div class="card-icon-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+            </div>
+            <h3>Pillars of Growth</h3>
+            <ul class="values-list">
+              <li>
+                <strong>Interest &amp; Motivation:</strong>
+                <span>Driven to design intuitive, high-impact digital solutions that solve tangible problems for users and modern businesses.</span>
+              </li>
+              <li>
+                <strong>Interdisciplinary Potential:</strong>
+                <span>Connecting software engineering, systems analysis, UI design, and business process modeling.</span>
+              </li>
+              <li>
+                <strong>Work Ethic &amp; Excellence:</strong>
+                <span>Committed to clean code, systematic troubleshooting, punctuality, and continuous learning.</span>
+              </li>
+            </ul>
+          </article>
 
-					</div>
+          <!-- Card 3: Language & Key Facts -->
+          <article class="info-card reveal">
+            <div class="card-icon-badge">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h3>Language Proficiency</h3>
+            <div class="language-bars">
+              <div class="lang-item">
+                <div class="lang-header">
+                  <span class="lang-name">Bahasa Indonesia</span>
+                  <span class="lang-level">Native</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div>
+              </div>
+              <div class="lang-item">
+                <div class="lang-header">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Working Proficiency</span>
+                </div>
+                <div class="bar-track"><div class="bar-fill" style="width: 80%;"></div></div>
+              </div>
+            </div>
 
-				<!-- Footer -->
-					<footer id="footer">
-						<section>
-							<form method="post" action="#">
-								<div class="fields">
-									<div class="field">
-										<label for="name">Name</label>
-										<input type="text" name="name" id="name" />
-									</div>
-									<div class="field">
-										<label for="email">Email</label>
-										<input type="text" name="email" id="email" />
-									</div>
-									<div class="field">
-										<label for="message">Message</label>
-										<textarea name="message" id="message" rows="3"></textarea>
-									</div>
-								</div>
-								<ul class="actions">
-									<li><input type="submit" value="Send Message" /></li>
-								</ul>
-							</form>
-						</section>
-						<section class="split contact">
-							<section class="alt">
-								<h3>Address</h3>
-								<p>1234 Somewhere Road #87257<br />
-								Nashville, TN 00000-0000</p>
-							</section>
-							<section>
-								<h3>Phone</h3>
-								<p><a href="#">(000) 000-0000</a></p>
-							</section>
-							<section>
-								<h3>Email</h3>
-								<p><a href="#">info@untitled.tld</a></p>
-							</section>
-							<section>
-								<h3>Social</h3>
-								<ul class="icons alt">
-									<li><a href="#" class="icon brands alt fa-twitter"><span class="label">Twitter</span></a></li>
-									<li><a href="#" class="icon brands alt fa-facebook-f"><span class="label">Facebook</span></a></li>
-									<li><a href="#" class="icon brands alt fa-instagram"><span class="label">Instagram</span></a></li>
-									<li><a href="#" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-								</ul>
-							</section>
-						</section>
-					</footer>
+            <div class="quick-facts">
+              <div class="fact-row">
+                <span class="fact-label">Education:</span>
+                <span class="fact-val">Surabaya University (UBAYA)</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-label">Degree:</span>
+                <span class="fact-val">Bachelor of Computing</span>
+              </div>
+              <div class="fact-row">
+                <span class="fact-label">Internship:</span>
+                <span class="fact-val">PT. Bia Bumi Jayendra</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-				<!-- Copyright -->
-					<div id="copyright">
-						<ul><li>&copy; Untitled</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li></ul>
-					</div>
+    <!-- Skills Section (Symmetrical 3-Column Categorized Grid) -->
+    <section class="section skills" id="skills">
+      <div class="section-inner">
+        <header class="section-head section-head--centered reveal">
+          <p class="eyebrow">Skills &amp; Expertise</p>
+          <h2>Comprehensive Technical &amp; Professional Competencies</h2>
+          <p class="section-lead">Extracted directly from verified academic coursework and industry internship experience.</p>
+        </header>
 
-			</div>
+        <div class="skills-grid">
+          <!-- Category 1 -->
+          <div class="skill-category-card reveal">
+            <div class="cat-header">
+              <div class="cat-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3>Web &amp; Full-Stack Development</h3>
+            </div>
+            <ul class="skill-tags-list">
+              <li><span class="skill-badge">HTML5 &amp; Semantic Web</span><span class="skill-desc">Accessible, structured markup</span></li>
+              <li><span class="skill-badge">CSS3 &amp; Responsive Layouts</span><span class="skill-desc">Flexbox, Grid, animations</span></li>
+              <li><span class="skill-badge">Bootstrap</span><span class="skill-desc">Rapid component-based styling</span></li>
+              <li><span class="skill-badge">JavaScript (ES6+)</span><span class="skill-desc">DOM manipulation &amp; client-side logic</span></li>
+              <li><span class="skill-badge">PHP</span><span class="skill-desc">Server-side business logic &amp; APIs</span></li>
+              <li><span class="skill-badge">MySQL</span><span class="skill-desc">Relational DB design &amp; query optimization</span></li>
+            </ul>
+          </div>
 
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
+          <!-- Category 2 -->
+          <div class="skill-category-card reveal">
+            <div class="cat-header">
+              <div class="cat-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </div>
+              <h3>Software Engineering &amp; Architecture</h3>
+            </div>
+            <ul class="skill-tags-list">
+              <li><span class="skill-badge">Software Engineering</span><span class="skill-desc">SDLC, modular design &amp; testing</span></li>
+              <li><span class="skill-badge">Systems Analysis</span><span class="skill-desc">Requirements modeling &amp; workflow</span></li>
+              <li><span class="skill-badge">Hybrid Mobile Programming</span><span class="skill-desc">Cross-platform development principles</span></li>
+              <li><span class="skill-badge">Git &amp; GitHub</span><span class="skill-desc">Version control &amp; team branch workflows</span></li>
+              <li><span class="skill-badge">Bug Fixing &amp; Maintenance</span><span class="skill-desc">Root-cause analysis &amp; performance tuning</span></li>
+              <li><span class="skill-badge">Database Management</span><span class="skill-desc">Normalization, indexing &amp; CRUD operations</span></li>
+            </ul>
+          </div>
 
-	</body>
+          <!-- Category 3 -->
+          <div class="skill-category-card reveal">
+            <div class="cat-header">
+              <div class="cat-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <h3>Management &amp; Interpersonal</h3>
+            </div>
+            <ul class="skill-tags-list">
+              <li><span class="skill-badge">Creative Problem Solving</span><span class="skill-desc">Analytical approach to technical roadblocks</span></li>
+              <li><span class="skill-badge">Project Management</span><span class="skill-desc">Milestone planning &amp; task tracking</span></li>
+              <li><span class="skill-badge">Time Management</span><span class="skill-desc">High discipline under deadlines</span></li>
+              <li><span class="skill-badge">Team Collaboration</span><span class="skill-desc">Effective coordination in group projects</span></li>
+              <li><span class="skill-badge">Adaptability &amp; Learning</span><span class="skill-desc">Fast absorption of new tech stacks</span></li>
+              <li><span class="skill-badge">Business Process Understanding</span><span class="skill-desc">Aligning tech solutions to user needs</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section (Curated Projects & Solutions) -->
+    <section class="section projects" id="projects">
+      <div class="section-inner">
+        <header class="section-head section-head--centered reveal">
+          <p class="eyebrow">Portfolio Showcase</p>
+          <h2>Curated Projects &amp; Solutions</h2>
+          <p class="section-lead">
+            A curated collection of best works demonstrating end-to-end technical execution, collaborative impact, and continuous learning.
+          </p>
+        </header>
+
+        <div class="projects-grid">
+          <!-- Project 1: Enterprise Web Portal (Work Assignment) -->
+          <article class="project-card reveal">
+            <div class="project-card-header">
+              <div class="project-badge-group">
+                <span class="badge badge-type">Work Assignment</span>
+                <span class="badge badge-collab">Group Project</span>
+              </div>
+              <span class="project-period">Sep 2025 – Dec 2025</span>
+            </div>
+
+            <h3 class="project-title">Enterprise Web Portal &amp; System Optimization</h3>
+            <p class="project-org">PT. Bia Bumi Jayendra · Jakarta, Indonesia</p>
+            
+            <p class="project-summary">
+              <strong>Summary:</strong> A high-performance corporate web portal developed and maintained to streamline user operations, manage company data, and deliver an intuitive user experience.
+            </p>
+
+            <div class="project-details">
+              <div class="detail-block">
+                <span class="detail-label">Role in Group:</span>
+                <p>Web Developer Intern — Responsible for end-to-end bug fixing, database structure updates, developing custom module features, and conducting systematic regression testing.</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">What I Learned:</span>
+                <p>Deepened proficiency in production-level PHP/MySQL maintenance, collaborative Git workflows, sprint planning, and writing maintainable code under professional standards.</p>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <ul class="tags">
+                <li>PHP</li>
+                <li>MySQL</li>
+                <li>JavaScript</li>
+                <li>Bootstrap</li>
+                <li>Git</li>
+                <li>Bug Fixing</li>
+              </ul>
+              <div class="project-links">
+                <a href="#experience" class="link-btn">
+                  <span>View Experience Details</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="https://github.com/putroadiirvanwork" target="_blank" rel="noopener noreferrer" class="link-btn link-btn--secondary">
+                  <span>GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Undergraduate Capstone Thesis (PT. Karya Niaga Perkasa) -->
+          <article class="project-card reveal">
+            <div class="project-card-header">
+              <div class="project-badge-group">
+                <span class="badge badge-type">Capstone Thesis</span>
+                <span class="badge badge-collab">Individual Project</span>
+              </div>
+              <span class="project-period">Jan 2026 · UBAYA</span>
+            </div>
+
+            <h3 class="project-title">Heavy Cargo Logistics &amp; CRM System with Fleet Recommendation</h3>
+            <p class="project-org">PT. Karya Niaga Perkasa · Universitas Surabaya (UBAYA)</p>
+
+            <p class="project-summary">
+              <strong>Summary:</strong> An integrated logistics and Operational CRM web application featuring a Content-Based Filtering recommendation engine for truck selection, real-time routing, and digital payments.
+            </p>
+
+            <div class="project-details">
+              <div class="detail-block">
+                <span class="detail-label">Role in Project:</span>
+                <p>Sole Researcher &amp; Full-Stack Engineer (Individual Project) — Conducted end-to-end systems analysis, architected a 17-table database schema, implemented the Cosine Similarity recommendation algorithm, and integrated third-party APIs.</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">Impact Made:</span>
+                <p>Digitized manual spreadsheet operations into an automated platform, integrated OSRM for accurate road distance calculation, implemented Midtrans Snap payment gateway, and enabled real-time shipment status tracking.</p>
+              </div>
+
+              <div class="detail-block">
+                <span class="detail-label">What I Learned:</span>
+                <p>Mastered full-lifecycle software engineering (SDLC), vector space modeling with min-max normalization, spatial routing API integration (OSRM &amp; Nominatim), secure payment workflows, and real-world stakeholder validation.</p>
+              </div>
+            </div>
+
+            <div class="project-footer">
+              <ul class="tags">
+                <li>PHP</li>
+                <li>MySQL (17 Tables)</li>
+                <li>Content-Based Filtering</li>
+                <li>Cosine Similarity</li>
+                <li>OSRM API</li>
+                <li>Midtrans Gateway</li>
+                <li>JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/putroadiirvanwork" target="_blank" rel="noopener noreferrer" class="link-btn">
+                  <span>View Repository &amp; Code</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Sections (Symmetrical 2-Column Grid) -->
+    <section class="section experience-education" id="experience">
+      <div class="section-inner">
+        <div class="dual-columns-grid">
+          <!-- Experience Column -->
+          <div class="timeline-column reveal">
+            <header class="column-head">
+              <div class="column-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+              </div>
+              <div>
+                <p class="eyebrow">Work Experience</p>
+                <h2>Professional Journey</h2>
+              </div>
+            </header>
+
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="time-tag">Sep 2025 — Des 2025</span>
+                <span class="time-location">Jakarta, Indonesia</span>
+              </div>
+              <h3 class="timeline-title">Web Development Intern</h3>
+              <p class="timeline-company">PT. Bia Bumi Jayendra</p>
+              
+              <ul class="timeline-responsibilities">
+                <li>
+                  <strong>Bug Fixing &amp; Code Analysis:</strong> Analyzed system logs and resolved website errors to ensure continuous uptime and seamless user interactions.
+                </li>
+                <li>
+                  <strong>Feature Development:</strong> Developed and customized dynamic web modules tailored to business specifications and client requirements.
+                </li>
+                <li>
+                  <strong>System Maintenance:</strong> Conducted routine website maintenance and performance profiling to maintain high speed and accessibility.
+                </li>
+                <li>
+                  <strong>Database Management:</strong> Managed, queried, and updated relational database tables in MySQL for data consistency and reliability.
+                </li>
+                <li>
+                  <strong>Testing &amp; Teamwork:</strong> Conducted quality assurance testing and collaborated actively with fellow developers to troubleshoot and deploy updates smoothly.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="timeline-column reveal" id="education">
+            <header class="column-head">
+              <div class="column-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              </div>
+              <div>
+                <p class="eyebrow">Academic Credentials</p>
+                <h2>Education &amp; Background</h2>
+              </div>
+            </header>
+
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="time-tag">Agt 2022 — Jan 2026</span>
+                <span class="time-highlight">GPA: 3.507 / 4.00</span>
+              </div>
+              <h3 class="timeline-title">Bachelor of Computing — Information System</h3>
+              <p class="timeline-company">Universitas Surabaya (UBAYA) · Surabaya, Indonesia</p>
+              
+              <ul class="timeline-responsibilities">
+                <li>
+                  <strong>Academic Excellence:</strong> Completed the comprehensive Information Systems degree program with a cumulative GPA of 3.507 / 4.00.
+                </li>
+                <li>
+                  <strong>Core Coursework:</strong> Software Development, Systems Analysis &amp; Design, Database Management Systems, Business Processes, and Hybrid Mobile Programming.
+                </li>
+                <li>
+                  <strong>Practical Experience:</strong> Developed real-world web applications through diverse academic capstones and an industry internship, establishing a solid foundation in web architecture and problem solving.
+                </li>
+              </ul>
+
+              <div class="edu-badges">
+                <span class="edu-badge">High Honors (GPA 3.507)</span>
+                <span class="edu-badge">Information Systems</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section (Centered & Symmetrical) -->
+    <section class="section contact" id="contact">
+      <div class="section-inner">
+        <div class="contact-card reveal">
+          <p class="eyebrow">Let's Connect</p>
+          <h2>Ready to Collaborate &amp; Innovate</h2>
+          <p class="contact-lead">
+            I am actively seeking opportunities to contribute my web development expertise, learn rapidly, and build impactful applications. Let's create something meaningful together!
+          </p>
+
+          <div class="contact-grid">
+            <a class="contact-pill" href="mailto:putroadiirvanwork@gmail.com">
+              <div class="pill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              </div>
+              <div class="pill-text">
+                <span class="pill-title">Email</span>
+                <span class="pill-value">putroadiirvanwork@gmail.com</span>
+              </div>
+            </a>
+
+            <a class="contact-pill" href="tel:+6281231595551">
+              <div class="pill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              </div>
+              <div class="pill-text">
+                <span class="pill-title">Phone / WhatsApp</span>
+                <span class="pill-value">+62 812-3159-5551</span>
+              </div>
+            </a>
+
+            <div class="contact-pill contact-pill--static">
+              <div class="pill-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              </div>
+              <div class="pill-text">
+                <span class="pill-title">Location</span>
+                <span class="pill-value">Mojokerto, Indonesia (61723)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions-footer">
+            <a class="btn btn-primary" href="files/IrvanAdiPutro_CV.pdf" target="_blank" rel="noopener">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+              Download Full CV (PDF)
+            </a>
+            <a class="btn btn-ghost-dark" href="https://github.com/putroadiirvanwork" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              GitHub Profile
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Symmetrical Footer (Clean, No Back-to-Top Button) -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-copy">
+        <p>© <span id="year"></span> Irvan Adi Putro. All rights reserved.</p>
+        <p class="footer-sub">Information Systems Graduate · Universitas Surabaya (UBAYA)</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
